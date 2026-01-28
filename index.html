@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SolarEdge Expert – technický specialista FVE</title>
+  <style>
+    body {font-family: Arial, sans-serif; margin:0; line-height:1.6; background:#f2f5f9; color:#222;}
+    header {background:linear-gradient(135deg,#0b3c5d,#1e5f9e); color:#fff; padding:50px 20px; text-align:center; border-bottom:4px solid #d4af37;}
+    .mode-switch{display:inline-flex; gap:6px; padding:6px; background:rgba(255,255,255,0.15); border-radius:14px; box-shadow:0 4px 12px rgba(0,0,0,0.2); margin-bottom:20px;}
+    .mode-switch button{padding:10px 22px; border-radius:10px; border:1px solid transparent; cursor:pointer; font-weight:bold; letter-spacing:.5px; transition:.25s;}
+    .mode-switch .active{background:#d4af37; color:#0b3c5d; box-shadow:0 4px 10px rgba(212,175,55,.6);}    
+    .mode-switch .inactive{background:transparent; border:1px solid rgba(255,255,255,.5); color:#fff;}
+    section{padding:40px 20px; max-width:1000px; margin:auto;}
+    h2{color:#0b3c5d;}
+    .services{display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px;}
+    .card{background:#fff; padding:20px; border-radius:10px; border-top:4px solid #d4af37; box-shadow:0 6px 14px rgba(0,0,0,.08);}    
+    footer{background:#0b3c5d; color:#fff; text-align:center; padding:20px;}
+  </style>
+</head>
+<body>
+
+<header>
+  <div style="display:flex; justify-content:space-between; align-items:center; max-width:1000px; margin:0 auto 20px;">
+    <div class="mode-switch">
+      <button onclick="switchMode('servis')" id="btnServis" class="active">Servis</button>
+      <button onclick="switchMode('epc')" id="btnEpc" class="inactive">EPC / B2B</button>
+    </div>
+    <div>
+      <a href="index.html" style="color:#d4af37; font-weight:bold; margin-right:10px;">CZ</a>
+      <a href="index-en.html" style="color:#fff; text-decoration:underline;">EN</a>
+    </div>
+  </div>
+  <h1 id="heroTitle">SolarEdge Expert – technický specialista FVE</h1>
+  <p id="heroSubtitle"><strong>Commissioning • Servis • Technický dozor</strong></p>
+  <p style="opacity:.9">Technická podpora • Commissioning • Nezávislý technický dozor</p>
+</header>
+
+<section>
+  <h2>Profil technického experta</h2>
+  <p>
+    Nezávislý <strong>SolarEdge Expert</strong> se specializací na fotovoltaické systémy v segmentu residential a C&amp;I.
+    Zaměřuji se na commissioning, pokročilou diagnostiku, monitoring, servis a externí technický dozor.
+  </p>
+  <p>
+    Působím jako <strong>technický partner</strong> pro EPC kontraktory, instalační firmy a investory,
+    zejména u složitých projektů, technických eskalací a přejímek díla.
+  </p>
+</section>
+
+<section>
+  <h2>Služby</h2>
+  <div class="services" id="servicesServis">
+    <div class="card"><h3>Commissioning FVE</h3><p>Uvedení FVE do provozu včetně kontroly zapojení, parametrů, bezpečnosti a základního monitoringu.</p></div>
+    <div class="card"><h3>Diagnostika a oživování</h3><p>Technická diagnostika, identifikace chyb a zprovoznění nefunkčních nebo chybně nakonfigurovaných FVE.</p></div>
+    <div class="card"><h3>Servis a údržba</h3><p>Pravidelné servisní prohlídky, vyhodnocení provozních dat a preventivní technická údržba.</p></div>
+    <div class="card"><h3>Školení instalačních firem</h3><p>Odborná technická školení zaměřená na instalaci, konfiguraci a servis FVE.</p></div>
+  </div>
+
+  <div class="services" id="servicesEpc" style="display:none;">
+    <div class="card"><h3>Externí technický dozor FVE (EPC / B2B)</h3><p>Nezávislý technický dozor nad realizací FVE projektů a kontrola souladu s projektovou dokumentací.</p></div>
+    <div class="card"><h3>Commissioning & technická přejímka</h3><p>Dohled nad commissioningem, funkční testy a technická přejímka dokončeného díla.</p></div>
+    <div class="card"><h3>SolarEdge Expert podpora</h3><p>Pokročilá diagnostika, monitoring a řešení eskalací u SolarEdge systémů.</p></div>
+    <div class="card"><h3>Technický audit</h3><p>Audit kvality realizace, dokumentace a souladu s normami a požadavky výrobců.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Certifikace</h2>
+  <div class="services">
+    <div class="card"><img src="images/solaredge-fundamentals.jpg" alt="SolarEdge Fundamentals" style="width:100%"><p><strong>SolarEdge Fundamentals</strong></p></div>
+    <div class="card"><img src="images/solaredge-expert-installer.jpg" alt="SolarEdge Expert Installer" style="width:100%"><p><strong>SolarEdge Expert Installer</strong></p></div>
+    <div class="card"><img src="images/solaredge-commercial-expert.jpg" alt="SolarEdge Commercial Expert" style="width:100%"><p><strong>SolarEdge Commercial & C&amp;I Expert</strong></p></div>
+    <div class="card"><img src="images/solaredge-monitoring-pro.jpg" alt="SolarEdge Monitoring Professional" style="width:100%"><p><strong>SolarEdge Monitoring Professional</strong></p></div>
+    <div class="card"><img src="images/solaredge-one-ci.jpg" alt="SolarEdge ONE C&amp;I" style="width:100%"><p><strong>SolarEdge ONE – C&amp;I Platform</strong></p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Kontakt</h2>
+  <p>
+    <strong>E-mail:</strong> <a href="mailto:wrhel.lukas@gmail.com">wrhel.lukas@gmail.com</a><br>
+    <strong>Telefon:</strong> <a href="tel:+420603321664">+420 603 321 664</a>
+  </p>
+</section>
+
+<footer>
+  <p>&copy; 2026 SolarEdge Expert – technický specialista FVE</p>
+</footer>
+
+<script>
+function switchMode(mode){
+  const s=document.getElementById('servicesServis');
+  const e=document.getElementById('servicesEpc');
+  const bs=document.getElementById('btnServis');
+  const be=document.getElementById('btnEpc');
+  const t=document.getElementById('heroTitle');
+  const sub=document.getElementById('heroSubtitle');
+  if(mode==='servis'){
+    s.style.display='grid';e.style.display='none';bs.className='active';be.className='inactive';
+    t.innerText='SolarEdge Expert – servis a commissioning FVE';
+    sub.innerHTML='<strong>Servis • Diagnostika • Školení instalačních firem</strong>';
+  } else {
+    s.style.display='none';e.style.display='grid';be.className='active';bs.className='inactive';
+    t.innerText='SolarEdge Expert – externí technický dozor FVE';
+    sub.innerHTML='<strong>EPC • B2B • C&amp;I projekty</strong>';
+  }
+}
+</script>
+</body>
+</html>

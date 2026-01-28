@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SolarEdge Expert – PV Technical Specialist</title>
+  <style>
+    body {font-family: Arial, sans-serif; margin:0; line-height:1.6; background:#f2f5f9; color:#222;}
+    header {background:linear-gradient(135deg,#0b3c5d,#1e5f9e); color:#fff; padding:50px 20px; text-align:center; border-bottom:4px solid #d4af37;}
+    .mode-switch{display:inline-flex; gap:6px; padding:6px; background:rgba(255,255,255,0.15); border-radius:14px; box-shadow:0 4px 12px rgba(0,0,0,0.2); margin-bottom:20px;}
+    .mode-switch button{padding:10px 22px; border-radius:10px; border:1px solid transparent; cursor:pointer; font-weight:bold; letter-spacing:.5px; transition:.25s;}
+    .mode-switch .active{background:#d4af37; color:#0b3c5d; box-shadow:0 4px 10px rgba(212,175,55,.6);}    
+    .mode-switch .inactive{background:transparent; border:1px solid rgba(255,255,255,.5); color:#fff;}
+    section{padding:40px 20px; max-width:1000px; margin:auto;}
+    h2{color:#0b3c5d;}
+    .services{display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px;}
+    .card{background:#fff; padding:20px; border-radius:10px; border-top:4px solid #d4af37; box-shadow:0 6px 14px rgba(0,0,0,.08);}    
+    footer{background:#0b3c5d; color:#fff; text-align:center; padding:20px;}
+  </style>
+</head>
+<body>
+
+<header>
+  <div style="display:flex; justify-content:space-between; align-items:center; max-width:1000px; margin:0 auto 20px;">
+    <div class="mode-switch">
+      <button onclick="switchMode('service')" id="btnService" class="active">Service</button>
+      <button onclick="switchMode('epc')" id="btnEpc" class="inactive">EPC / B2B</button>
+    </div>
+    <div>
+      <a href="index.html" style="color:#fff; margin-right:10px; text-decoration:underline;">CZ</a>
+      <a href="index-en.html" style="color:#d4af37; font-weight:bold;">EN</a>
+    </div>
+  </div>
+  <h1 id="heroTitle">SolarEdge Expert – PV Technical Specialist</h1>
+  <p id="heroSubtitle"><strong>Commissioning • Service • Technical Supervision</strong></p>
+  <p style="opacity:.9">Technical Support • Commissioning • Independent Supervision</p>
+</header>
+
+<section>
+  <h2>Technical Expert Profile</h2>
+  <p>
+    Independent <strong>SolarEdge Expert</strong> specialized in photovoltaic systems for residential and C&amp;I projects.
+    Focus on commissioning, advanced diagnostics, monitoring, service and independent technical supervision.
+  </p>
+  <p>
+    Acting as a <strong>technical partner</strong> for EPC contractors, installers and investors,
+    especially for complex projects, escalations and final technical acceptance.
+  </p>
+</section>
+
+<section>
+  <h2>Services</h2>
+  <div class="services" id="servicesService">
+    <div class="card"><h3>PV Commissioning</h3><p>System commissioning including wiring checks, parameter validation, safety verification and basic monitoring.</p></div>
+    <div class="card"><h3>System Troubleshooting</h3><p>Technical diagnostics, fault identification and recovery of non-performing PV systems.</p></div>
+    <div class="card"><h3>Service & Maintenance</h3><p>Regular inspections, operational data analysis and preventive maintenance.</p></div>
+    <div class="card"><h3>Installer Training</h3><p>Technical training for installation companies focused on configuration and service.</p></div>
+  </div>
+
+  <div class="services" id="servicesEpc" style="display:none;">
+    <div class="card"><h3>Independent Technical Supervision (EPC / B2B)</h3><p>Independent supervision of PV project execution and compliance with design documentation.</p></div>
+    <div class="card"><h3>Commissioning & Acceptance</h3><p>Commissioning oversight, functional testing and final technical acceptance.</p></div>
+    <div class="card"><h3>SolarEdge Expert Support</h3><p>Advanced diagnostics, monitoring and escalation handling for SolarEdge systems.</p></div>
+    <div class="card"><h3>Technical Audit</h3><p>Audit of execution quality, documentation and compliance with standards.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Certifications</h2>
+  <div class="services">
+    <div class="card"><img src="images/solaredge-fundamentals.jpg" alt="SolarEdge Fundamentals" style="width:100%"><p><strong>SolarEdge Fundamentals</strong></p></div>
+    <div class="card"><img src="images/solaredge-expert-installer.jpg" alt="SolarEdge Expert Installer" style="width:100%"><p><strong>SolarEdge Expert Installer</strong></p></div>
+    <div class="card"><img src="images/solaredge-commercial-expert.jpg" alt="SolarEdge Commercial Expert" style="width:100%"><p><strong>SolarEdge Commercial & C&I Expert</strong></p></div>
+    <div class="card"><img src="images/solaredge-monitoring-pro.jpg" alt="SolarEdge Monitoring Professional" style="width:100%"><p><strong>SolarEdge Monitoring Professional</strong></p></div>
+    <div class="card"><img src="images/solaredge-one-ci.jpg" alt="SolarEdge ONE C&I" style="width:100%"><p><strong>SolarEdge ONE – C&I Platform</strong></p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <p>
+    <strong>E-mail:</strong> <a href="mailto:wrhel.lukas@gmail.com">wrhel.lukas@gmail.com</a><br>
+    <strong>Phone:</strong> <a href="tel:+420603321664">+420 603 321 664</a>
+  </p>
+</section>
+
+<footer>
+  <p>&copy; 2026 SolarEdge Expert – PV Technical Specialist</p>
+</footer>
+
+<script>
+function switchMode(mode){
+  const s=document.getElementById('servicesService');
+  const e=document.getElementById('servicesEpc');
+  const bs=document.getElementById('btnService');
+  const be=document.getElementById('btnEpc');
+  const t=document.getElementById('heroTitle');
+  const sub=document.getElementById('heroSubtitle');
+  if(mode==='service'){s.style.display='grid';e.style.display='none';bs.className='active';be.className='inactive';t.innerText='SolarEdge Expert – PV Service & Commissioning';sub.innerHTML='<strong>Service • Commissioning • Training</strong>';}else{s.style.display='none';e.style.display='grid';be.className='active';bs.className='inactive';t.innerText='SolarEdge Expert – Technical Supervision';sub.innerHTML='<strong>EPC • B2B • C&I Projects</strong>';}}
+</script>
+</body>
+</html>
